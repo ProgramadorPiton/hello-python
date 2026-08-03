@@ -1,4 +1,7 @@
-name = input("What is your name? ")
-print(f"Hello, {name}!")
+from calculator import add
 
-print("Welcome to my first application!")
+print("Welcome to my calculator!")
+
+result = add(5, 3)
+
+print(f"5 + 3 = {result}")
